@@ -108,15 +108,22 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptates vero sint v
         // Properties are key and value pairs
         // objects
 
-       const person = {
+       let person = {
         fullName: 'John Doe',
         emailAddress: 'John.doe@gmail.com',
         occupation: 'Frontend Engineer',
         age: 28,
         gender: 'Male',
-        isMarried: 'true'
+        isMarried: 'true',
+        role: "Admin",
        };
-       
+
+       person.role = "Manager";
+       person.age = person.age - 1;
+       console.log(person);
+       console.log("role", person.role);
+       console.log("age", person["age"])
+
       </script>
 </body>
 </html> 
